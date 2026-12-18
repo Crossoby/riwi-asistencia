@@ -27,3 +27,5 @@ Visualización basada en la nueva hoja de Google Sheets.
 - `datos/Asistencias.csv`: 360 registros y campos calculados.
 
 Los datos son simulados para fines académicos. Se conservan los estados y los minutos de tardanza de los registros originales y se armoniza el horario de inicio a las 13:30 para que coincida con los datos de llegada. La puntualidad se calcula sobre todos los registros; las excusas no se cuentan como asistencia.
+
+Formulario de asistencia: https://docs.google.com/forms/d/e/1FAIpQLSeSmipCCE48BRXqWlyBObmoFUg7OwSMzICjOULQ2_iZYAkYyg/viewform
